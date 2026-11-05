@@ -1,12 +1,12 @@
 # Hi, I'm Haoyu He 👋
 
-**Master's Student @ CUHK-Shenzhen · Multimodal & LLM Algorithm Intern @ DiDi**
+**Multimodal & LLM Algorithm Intern @ DiDi · M.S. Student in CIE @ CUHK-Shenzhen**
 
 [Email](mailto:haoyuhe@link.cuhk.edu.cn) · [GitHub](https://github.com/Haoyu-H)
 
 ## 👋 About Me
 
-I am a master's student in **Computer and Information Engineering** at **The Chinese University of Hong Kong, Shenzhen**. I received my bachelor's degree in **Computer Science and Technology** from **Tianjin University**.
+I am an **M.S. student in CIE (Computer and Information Engineering)** at **CUHK-Shenzhen**. I received my **B.Eng. in CS (Computer Science and Technology)** from **Tianjin University**.
 
 I am currently an **algorithm intern at DiDi**, working on **multimodal and large language model algorithms**. My interests lie in multimodal learning and large language models.
 
@@ -25,10 +25,10 @@ I am currently an **algorithm intern at DiDi**, working on **multimodal and larg
 
 ## 🎓 Education
 
-- **The Chinese University of Hong Kong, Shenzhen**  
-  Master's student in Computer and Information Engineering · In progress
+- **CUHK-Shenzhen**  
+  M.S. in CIE · In progress
 - **Tianjin University**  
-  Bachelor's degree in Computer Science and Technology
+  B.Eng. in CS
 
 ## 📫 Contact
 
