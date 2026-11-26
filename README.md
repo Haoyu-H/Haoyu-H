@@ -8,7 +8,7 @@
 
 I am an **M.S. student in CIE (Computer and Information Engineering)** at **CUHK-Shenzhen**. I received my **B.Eng. in CS (Computer Science and Technology)** from **Tianjin University**.
 
-I am currently an **algorithm intern at DiDi**, working on **multimodal and large language model algorithms**. My interests lie in multimodal learning and large language models.
+I am currently an **LLM algorithm intern at DiDi**, working on **multimodal and large language model algorithms**. My interests lie in multimodal learning and large language models.
 
 ## 🔬 Research Interests
 
